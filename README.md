@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/32VerifyingReferencesAndCopies` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppVerifyingReferencesAndCopies`](https://github.com/YuZhangWang/CppVerifyingReferencesAndCopies) |
-| 配套博客 | [Verifying References And Copies](https://yuzhang.wang/project-cpp-verifying-references-and-copies/) |
+| 配套博客 | [Verifying References And Copies](https://yuzhang.wang/255-cpp-verifying-references-and-copies/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ private:
 
 ## 相关文章
 
-- 博客文章：[Verifying References And Copies](https://yuzhang.wang/project-cpp-verifying-references-and-copies/)
+- 博客文章：[Verifying References And Copies](https://yuzhang.wang/255-cpp-verifying-references-and-copies/)
 - GitHub 仓库：[CppVerifyingReferencesAndCopies](https://github.com/YuZhangWang/CppVerifyingReferencesAndCopies)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
